@@ -2,7 +2,7 @@
 
 ## Contents
 
-- [1. Original measurement plan](#1-original-measurement-plan)
+- [1. Measurement plan](#1-measurement-plan)
 - [2. Sensor architecture](#2-sensor-architecture)
 - [3. Measurement setup](#3-measurement-setup)
 - [4. Measurement procedure](#4-measurement-procedure)
@@ -20,7 +20,7 @@
 
 ---
 
-## 1. Original measurement plan
+## 1. Measurement plan
 
 ### 1.1 Objective
 
