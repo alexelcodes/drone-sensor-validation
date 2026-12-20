@@ -1,0 +1,27 @@
+Done. 30s capture saved to baseline/telemetry_capture.csv
+Message counts (update rate = count / duration):
+  UNKNOWN_8: 31 msgs, ~1.0 Hz
+  UNKNOWN_411: 11 msgs, ~0.4 Hz
+  ATTITUDE: 2916 msgs, ~97.2 Hz
+  PING: 30 msgs, ~1.0 Hz
+  TIMESYNC: 293 msgs, ~9.8 Hz
+  ALTITUDE: 293 msgs, ~9.8 Hz
+  ATTITUDE_TARGET: 293 msgs, ~9.8 Hz
+  POSITION_TARGET_LOCAL_NED: 293 msgs, ~9.8 Hz
+  VFR_HUD: 293 msgs, ~9.8 Hz
+  LOCAL_POSITION_NED: 876 msgs, ~29.2 Hz
+  ODOMETRY: 876 msgs, ~29.2 Hz
+  MISSION_CURRENT: 30 msgs, ~1.0 Hz
+  HIGHRES_IMU: 1458 msgs, ~48.6 Hz
+  ATTITUDE_QUATERNION: 1458 msgs, ~48.6 Hz
+  BATTERY_STATUS: 15 msgs, ~0.5 Hz
+  UNKNOWN_436: 15 msgs, ~0.5 Hz
+  ESTIMATOR_STATUS: 30 msgs, ~1.0 Hz
+  EXTENDED_SYS_STATE: 147 msgs, ~4.9 Hz
+  OPEN_DRONE_ID_LOCATION: 30 msgs, ~1.0 Hz
+  SCALED_PRESSURE: 30 msgs, ~1.0 Hz
+  SYS_STATUS: 147 msgs, ~4.9 Hz
+  SYSTEM_TIME: 30 msgs, ~1.0 Hz
+  UNKNOWN_380: 16 msgs, ~0.5 Hz
+  VIBRATION: 15 msgs, ~0.5 Hz
+  HEARTBEAT: 30 msgs, ~1.0 Hz

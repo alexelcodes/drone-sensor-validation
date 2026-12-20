@@ -1,0 +1,26 @@
+Bytes from the GPS: 315210
+
+GPS module (MON-VER):
+  ROM SPG 5.10 (7b202e)
+  000A0000
+  FWVER=SPG 5.10
+  PROTVER=34.10
+  GPS;GLO;GAL;BDS
+  SBAS;QZSS
+
+UBX messages:
+  NAV-DOP      2014
+  NAV-PVT      2013
+  NAV-STATUS   2012
+  MON-RF       201
+  MON-HW       41
+  MON-HW2      41
+  ACK-ACK      6
+  NAV-TIMEGPS  2
+  MON-VER      1
+  ACK-NAK      1
+
+NAV-PVT rows: 2013
+Last: no fix, 0 satellites, h_acc 4294967.29 m
+Last MON-RF: antenna unknown, jamming unknown, noise 94
+No NAV-SAT (set GPS_SAT_INFO = 1 to get the satellite list)
